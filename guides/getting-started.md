@@ -14,11 +14,11 @@ Open the [video generator](https://freevideoai.app/ai-video-generator). Sign in 
 
 ## 2. Check credits before starting
 
-In H3 Standard, Text to Video costs 6 credits per generation. Image to Video and First & Last Frame cost 8 credits each. Eligible new Google accounts receive a one-time grant of 60 welcome credits, valid for 30 days.
+H3 Standard costs 6 credits for 5 seconds, 8 for 10 seconds, or 12 for 15 seconds. The same rates apply to text, image and first-and-last-frame video. Eligible new Google accounts receive a one-time grant of 60 welcome credits, valid for 30 days.
 
-With the full 60 credits, you can submit ten Text to Video tasks and use all 60 credits, or seven Image to Video or First & Last Frame tasks and have four credits left.
+With the full 60 credits, you can make ten 5-second videos, seven 10-second videos (4 credits left), or five 15-second videos.
 
-Cloud quotes depend on the model, resolution and duration. Check the exact quote before submitting. Cloud accepts eligible purchased credits only. See [Pricing](https://freevideoai.app/pricing) for one-time packs and subscriptions. Annual plans save 30% compared with 12 monthly payments.
+Cloud quotes depend on the model, resolution and duration. Check the exact quote before submitting. Cloud accepts eligible purchased credits only. See [Pricing](https://freevideoai.app/pricing) for one-time packs and subscriptions. Annual savings vary by plan. The optional US$3.99 trial pack includes 100 permanent credits.
 
 ## 3. Make a simple first clip
 
@@ -45,7 +45,7 @@ H3 Standard MP4s retain model-generated audio, including when using welcome cred
 
 H3 Standard offers 5, 10 or 15 seconds and landscape 16:9 or portrait 9:16. Its workflow determines the output resolution. Start with a short test to establish the look.
 
-[H3 Image](https://freevideoai.app/ai-image-generator) costs 3 credits per generated image. Choose the video aspect ratio independently in Video Studio.
+[H3 Image](https://freevideoai.app/ai-image-generator) costs 1 credit per successful image. Choose the video aspect ratio independently in Video Studio.
 
 ## If something looks stuck
 

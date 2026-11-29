@@ -1,6 +1,6 @@
 # Image to Video with FreeVideo AI: Animate a Product Photo or Portrait
 
-Image to Video starts from a still image and uses a written prompt to guide movement. Try it for a product reveal, a portrait animation or a small camera move across an illustration. In H3 Standard it costs 8 credits per task and exports an MP4. H3 Standard MP4s retain model-generated audio, including when using welcome credits. Cloud quotes vary by model, resolution and duration and require eligible purchased credits.
+Image to Video starts from a still image and uses a written prompt to guide movement. Try it for a product reveal, a portrait animation or a small camera move across an illustration. H3 Standard exports an MP4. H3 Standard costs 6 credits for 5 seconds, 8 for 10 seconds, or 12 for 15 seconds. The same rates apply to text, image and first-and-last-frame video. H3 Standard MP4s retain model-generated audio, including when using welcome credits. Cloud quotes vary by model, resolution and duration and require eligible purchased credits.
 
 [Open Image to Video](https://freevideoai.app/ai-video-generator?mode=image-to-video)
 

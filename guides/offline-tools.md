@@ -116,7 +116,7 @@ Use `-` as the file argument to read JSON from standard input. Validation writes
 
 ## Use a video prompt on the website
 
-After validating a video plan, open [Video Studio](https://freevideoai.app/ai-video-generator), sign in, paste the prompt and select the settings in the browser. To generate a still, take the validated prompt to Image Studio. Each image costs 3 credits.
+After validating a video plan, open [Video Studio](https://freevideoai.app/ai-video-generator), sign in, paste the prompt and select the settings in the browser. To generate a still, take the validated prompt to Image Studio. Each successful image costs 1 credit.
 
 Eligible new Google accounts receive 60 one-time welcome credits, valid for 30 days. They apply to H3 Standard video and H3 Image. Cloud quotes are based on model, resolution and duration, and require eligible purchased credits. Review [Pricing](https://freevideoai.app/pricing) and [FAQ](https://freevideoai.app/faq) for current terms.
 

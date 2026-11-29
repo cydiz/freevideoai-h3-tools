@@ -34,7 +34,7 @@ node bin/cli.js validate image examples/image.json
 node bin/cli.js validate video examples/video.json
 ```
 
-Copy a video prompt into the website when you are ready to generate. The two example files above are offline validation fixtures. Take the validated image prompt to Image Studio to generate a still for 3 credits.
+Copy a video prompt into the website when you are ready to generate. The two example files above are offline validation fixtures. Take the validated image prompt to Image Studio to generate a still for 1 credit per successful image.
 
 Read the [CLI and JavaScript tutorial](guides/offline-tools.md) for installation, programmatic usage, defaults and error handling.
 
@@ -42,13 +42,13 @@ Read the [CLI and JavaScript tutorial](guides/offline-tools.md) for installation
 
 | Starting point            | Mode               | H3 Standard cost         |
 | ------------------------- | ------------------ | ------------------------ |
-| A written scene           | Text to Video      | 6 credits per generation |
-| One photo or illustration | Image to Video     | 8 credits per generation |
-| Two endpoint images       | First & Last Frame | 8 credits per generation |
+| A written scene           | Text to Video      | 5s: 6 · 10s: 8 · 15s: 12 |
+| One photo or illustration | Image to Video     | 5s: 6 · 10s: 8 · 15s: 12 |
+| Two endpoint images       | First & Last Frame | 5s: 6 · 10s: 8 · 15s: 12 |
 
-Eligible new Google accounts receive **60 one-time welcome credits**, valid for **30 days**. At H3 Standard rates, 60 credits cover up to ten Text to Video tasks with no credits left, or seven Image to Video or First & Last Frame tasks with four credits left.
+Eligible new Google accounts receive **60 one-time welcome credits**, valid for **30 days**. With the full 60 credits, you can make ten 5-second videos, seven 10-second videos (4 credits left), or five 15-second videos.
 
-Cloud uses dynamic pricing by model, resolution and duration. The studio shows the quote before submission. Cloud requires eligible purchased credits. Welcome credits can also fund H3 Image at 3 credits per image. The [Pricing page](https://freevideoai.app/pricing) lists credit packs and monthly and annual plans. Annual plans save 30% compared with 12 monthly payments.
+H3 video runs on Standard. Other available Cloud models use dynamic pricing by model, resolution and duration. The studio shows the quote before submission. Cloud requires eligible purchased credits. Welcome credits can also fund H3 Image at 1 credit per successful image. The [Pricing page](https://freevideoai.app/pricing) lists credit packs and monthly and annual plans. Annual savings vary by plan. The optional US$3.99 trial pack includes 100 permanent credits.
 
 ## Make your first video
 
@@ -76,7 +76,7 @@ Start with one subject, one action and one camera move. Review the result, then 
 
 ## Plan a product-image concept
 
-[H3 Image](https://freevideoai.app/ai-image-generator) is available to signed-in users at 3 credits per image. Use the offline toolkit to prepare a prompt for a tall product poster or a wider product card.
+[H3 Image](https://freevideoai.app/ai-image-generator) is available to signed-in users at 1 credit per successful image. Use the offline toolkit to prepare a prompt for a tall product poster or a wider product card.
 
 ```text
 An unbranded skincare serum bottle with clear glass, an ivory inner container, a white pump and brushed gold accents. The bottle floats at a slight diagonal above a glossy black pedestal. Suspended water droplets, a charcoal studio background, warm rim lighting and realistic reflections. One bottle, no lettering or logos.
@@ -90,7 +90,7 @@ H3 Standard offers 5-, 10-, or 15-second MP4 clips in landscape 16:9 or portrait
 
 ## Common questions
 
-**Can I start for free?** The one-time welcome grant lets eligible new Google accounts try H3 Standard. If all 60 credits go toward H3 Image, they cover 20 images at 3 credits each.
+**Can I start for free?** The one-time welcome grant lets eligible new Google accounts try H3 Standard. If all 60 credits go toward H3 Image, they cover 60 successful images at 1 credit each.
 
 **Do I need to install a model or supply an API key?** No for the website: sign in and use the browser interface. This repository does not provide a public generation API or local model installer.
 

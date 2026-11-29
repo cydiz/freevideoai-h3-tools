@@ -1,6 +1,6 @@
 # Plan a Product Image in H3 Image Studio
 
-Sign in to [FreeVideo AI](https://freevideoai.app/ai-image-generator) to generate an image for 3 credits. You can prepare a product concept offline or animate a photograph you already have in Video Studio.
+Sign in to [FreeVideo AI](https://freevideoai.app/ai-image-generator) to generate an image for 1 credit per successful image. You can prepare a product concept offline or animate a photograph you already have in Video Studio.
 
 [Open H3 Image Studio](https://freevideoai.app/ai-image-generator)
 
@@ -33,7 +33,7 @@ Before publishing, review the pump, cap, bottle outline, shadows and reflections
 1. Open [Image to Video](https://freevideoai.app/ai-video-generator?mode=image-to-video) with a PNG, JPEG or WebP photo you have permission to use, up to 10 MB.
 2. For H3 Standard, choose 16:9 or 9:16 and check the framing.
 3. Ask for a small camera move and restrained subject motion.
-4. Review the quote before submitting. H3 Standard Image to Video costs 8 credits per task.
+4. Review the quote before submitting. H3 Standard costs 6 credits for 5 seconds, 8 for 10 seconds, or 12 for 15 seconds. The same rates apply to text, image and first-and-last-frame video.
 5. Preview the finished MP4 and inspect the packaging and label before publishing.
 
 Prepare a crop that fits the intended video frame. Read the [product video guide](https://freevideoai.app/product-video-guide) for more examples, and check the [FAQ](https://freevideoai.app/faq) for current availability.

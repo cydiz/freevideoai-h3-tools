@@ -1,6 +1,6 @@
 # Text to Video with FreeVideo AI: Write Better Single-Shot Prompts
 
-Use Text to Video when you have a scene idea without a starting image. FreeVideo AI's H3 Standard workflow uses MiniMax H3 to create a short MP4 from your description at 6 credits per task. Cloud quotes vary by model, resolution and duration and require eligible purchased credits.
+Use Text to Video when you have a scene idea without a starting image. FreeVideo AI's H3 Standard workflow uses MiniMax H3 to create a short MP4 from your description with generated audio. H3 Standard costs 6 credits for 5 seconds, 8 for 10 seconds, or 12 for 15 seconds. The same rates apply to text, image and first-and-last-frame video. Cloud quotes vary by model, resolution and duration and require eligible purchased credits.
 
 [Open Text to Video](https://freevideoai.app/ai-video-generator?mode=text-to-video)
 

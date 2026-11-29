@@ -1,6 +1,6 @@
 # First & Last Frame Video: Build a Controlled Transition in FreeVideo AI
 
-First & Last Frame uses two uploaded images to guide a video's beginning and ending. Use it for a clear before-and-after composition, such as a product photographed under two lighting setups. In H3 Standard it costs 8 credits per task and exports an MP4. Cloud quotes vary by model, resolution and duration and require eligible purchased credits.
+First & Last Frame uses two uploaded images to guide a video's beginning and ending. Use it for a clear before-and-after composition, such as a product photographed under two lighting setups. H3 Standard exports an MP4. H3 Standard costs 6 credits for 5 seconds, 8 for 10 seconds, or 12 for 15 seconds. The same rates apply to text, image and first-and-last-frame video. Cloud quotes vary by model, resolution and duration and require eligible purchased credits.
 
 [Open First & Last Frame](https://freevideoai.app/ai-video-generator?mode=first-last-frame)
 
@@ -20,7 +20,7 @@ Very different objects or camera viewpoints can lead to warping or unexpected in
 
 Use PNG, JPEG or WebP, with each file no larger than 10 MB. Keep the subject's scale and placement similar. For video output, choose 16:9 or 9:16; prepare both images close to that orientation.
 
-Use two images you have permission to upload. You can also generate a reference in H3 Image for 3 credits.
+Use two images you have permission to upload. You can also generate a reference in H3 Image for 1 credit per successful image.
 
 ## Generate the transition
 
