@@ -46,7 +46,7 @@ Read the [CLI and JavaScript tutorial](guides/offline-tools.md) for installation
 | One photo or illustration | Image to Video     | 5s: 6 · 10s: 8 · 15s: 12 |
 | Two endpoint images       | First & Last Frame | 5s: 6 · 10s: 8 · 15s: 12 |
 
-Eligible new Google accounts receive **60 one-time welcome credits**, valid for **30 days**. With the full 60 credits, you can make ten 5-second videos, seven 10-second videos (4 credits left), or five 15-second videos.
+Eligible new Google accounts receive **6 one-time welcome credits**, valid for **7 days**. The full grant covers one 5-second H3 Standard video in any of the three modes above. A paid purchase unlocks the 10- and 15-second options.
 
 H3 video runs on Standard. Other available Cloud models use dynamic pricing by model, resolution and duration. The studio shows the quote before submission. Cloud requires eligible purchased credits. Welcome credits can also fund H3 Image at 1 credit per successful image. The [Pricing page](https://freevideoai.app/pricing) lists credit packs and monthly and annual plans. Annual savings vary by plan. The optional US$3.99 trial pack includes 100 permanent credits.
 
@@ -90,7 +90,7 @@ H3 Standard offers 5-, 10-, or 15-second MP4 clips in landscape 16:9 or portrait
 
 ## Common questions
 
-**Can I start for free?** The one-time welcome grant lets eligible new Google accounts try H3 Standard. If all 60 credits go toward H3 Image, they cover 60 successful images at 1 credit each.
+**Can I start for free?** The one-time welcome grant lets eligible new Google accounts try H3 Standard. If all 6 credits go toward H3 Image, they cover 6 successful images at 1 credit each.
 
 **Do I need to install a model or supply an API key?** No for the website: sign in and use the browser interface. This repository does not provide a public generation API or local model installer.
 
@@ -106,5 +106,5 @@ H3 Standard offers 5-, 10-, or 15-second MP4 clips in landscape 16:9 or portrait
 - [Website video prompt guide](https://freevideoai.app/ai-video-prompt-guide)
 - [Official creative guides](https://freevideoai.app/guides)
 
-Last reviewed November 21, 2026. Refer to the website for current controls, availability and pricing.
+Welcome-credit details reviewed December 7, 2026. Refer to the website for current controls, availability and pricing.
 
